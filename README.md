@@ -10,7 +10,7 @@ Third-year BSc Computer Science with Software Engineering student at Coventry Un
 
 ### [Reclaima](https://reclaima.sujaya.dev) · [GitHub](https://github.com/sujayamindev/reclaima)
 
-Flutter mobile app (offline-first via Drift/SQLite) on a FastAPI + PostgreSQL backend, behind a KrakenD gateway handling JWT validation and rate limiting. Receipt OCR runs through AWS Textract with a Claude Haiku cleanup layer, feeding per-item warranty and return-window tracking, deadline reminders, and one-tap PDF claim generation. Containerised on an OCI ARM VM with Terraform-managed infrastructure, Prometheus/Loki/Grafana and Sentry monitoring, and a multi-job CI/CD pipeline covering secret scanning, coverage gates, smoke tests, and auto-rollback.
+Flutter Android app on a FastAPI + PostgreSQL backend, behind a KrakenD gateway handling JWT validation and rate limiting. Receipt OCR runs through AWS Textract with a Claude Haiku cleanup layer, feeding per-item warranty and return-window tracking, deadline reminders, and one-tap PDF claim generation. Containerised on an OCI ARM VM with Terraform-managed infrastructure, Prometheus/Loki/Grafana and Sentry monitoring, and a multi-job CI/CD pipeline covering secret scanning, coverage gates, smoke tests, and auto-rollback.
 
 `Flutter` `FastAPI` `PostgreSQL` `KrakenD` `Docker` `Terraform` `OCI` `AWS Textract` `Bedrock` `GitHub Actions`
 
